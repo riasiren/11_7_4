@@ -1,0 +1,13 @@
+.simple-box {
+  background-color: #f3f4f6; /* фон */
+  color: #1f2937;            /* Глубокий темно-серый текст*/
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.simple-link {
+  background-color: #e0e7ff;
+  color: #1d4ed8;
+  text-decoration: none;
+  padding: 6px 12px;
+}

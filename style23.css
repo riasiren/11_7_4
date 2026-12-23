@@ -1,0 +1,26 @@
+/* Стилі для Етапу 23: Візуальні Ефекти */
+
+
+.effect-box {
+    width: 300px;
+    height: 150px;
+    margin: 30px auto;
+   
+    border-radius: 50%;
+    box-shadow: 0 10px 0 #185a3a;
+   
+    /* Дія 2: Налаштування фону */
+    background-image: url('https://placehold.co/300x150/3cb371/ffffff.png?text=BG');
+    background-size: cover; /* Розтягує зображення на всю область */
+    background-repeat: no-repeat; /* Запобігає повторенню */
+   
+    color: gray;
+    text-align: center;
+    line-height: 150px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/*
+0 перше число не зміщує тінь убік, а третє число робить її край абсолютно чітким. хміщенням вниз 10px дає тінь.
+*/

@@ -1,0 +1,29 @@
+/* Стилі для Етапу 22: CSS Grid */
+
+
+.grid-container {
+    /* Дія: Увімкнення Grid */
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    /* Додавання простору між комірками */
+    gap: 25px;
+   
+    background-color: #e0f8ff;
+    padding: 20px;
+    border: 1px solid #00bfff;
+    margin-top: 20px;
+}
+
+
+.grid-item {
+    background-color: #00bfff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-weight: 700;
+}
+
+/*
+100px фіксують ширину колонки, 3fr підляштовуются під вільний простір
+*/

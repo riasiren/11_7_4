@@ -1,0 +1,28 @@
+/* Стилі для Етапу 21: Flexbox */
+
+
+.flex-container {
+    /* Дія: Увімкнення Flexbox */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffe0e0;
+    padding: 20px;
+    border: 1px solid #ff6347;
+    margin-top: 20px;
+}
+
+
+.flex-item {
+    background-color: #ff6347;
+    color: white;
+    width: 100px;
+    padding: 15px 0;
+    text-align: center;
+font-family: Georgia, serif;
+}
+
+/*
+ flex-direction: column повертає головну вісь вертикально, а поперечну горизонтально. Через це justify-content починає вирівнювати елементи по вертикалі, а align-items по горизонталі
+*/
